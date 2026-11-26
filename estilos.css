@@ -1,0 +1,30 @@
+* {
+    margin:  0;
+    padding: 0;
+}
+
+html{
+    font-size: 15px;
+
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white
+}
+
+
+.layout{
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+}
+
+.layout_main{
+    width: 40rem;
+    max-width: 95%;
+    padding-top: 1rem;
+    background-color: lightblue;
+}
