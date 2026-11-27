@@ -169,3 +169,33 @@ body{
     color: #2563EB;
 
 }
+
+.main_synonyms {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.7rem;
+    margin-top: 2.5rem;
+}
+
+.synonyms_label {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #999999;
+}
+
+.synonyms_item {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #2563EB;
+}
+
+.layout_footer {
+    margin-top: 4rem;
+    padding-bottom: 1.5rem;
+}
+
+.footer_text {
+    font-size: 0.9rem;
+    color: #B3B3B3;
+}
