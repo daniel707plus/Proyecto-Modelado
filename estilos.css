@@ -87,6 +87,37 @@ body{
     font-weight: bold;
 }
 
+.main_word {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+.word_title {
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: #1A1A1A;
+}
+
+.word_play {
+    width: 3.4rem;
+    height: 3.4rem;
+    border: none;
+    border-radius: 50%;
+    background-color: #2B8CEE;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.play_icon {
+    font-size: 1.1rem;
+    margin-left: 0.15rem; 
+}
+
 .lenguage_icon{
     font-size: 0.7rem;
 
