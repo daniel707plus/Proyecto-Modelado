@@ -1,6 +1,7 @@
 * {
     margin:  0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 html{
@@ -43,4 +44,50 @@ body{
 .logo_icon {
     font-size: 2.4rem;
     color: #2563EB; 
+}
+
+.main_search{
+    display: flex;
+    flex-direction: row;
+
+    gap: 1rem;
+}
+
+.search_input{
+    width: 75%;
+    background-color: #F2F2F2;
+    padding: 1rem;
+    border-radius: 0.8rem;
+    display: flex;
+    align-items: center;
+}
+.search_input input{
+    width: 100%;
+    border: none;
+    background-color: transparent;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: bold;
+    
+}
+.search_input input::placeholder{
+    color: #333333;
+
+}
+
+.search_language{
+    width: 25%;
+    background-color: #F2F2F2;
+    padding: 1rem;
+    border-radius: 0.8rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.lenguage_icon{
+    font-size: 0.7rem;
+
 }
