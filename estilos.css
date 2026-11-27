@@ -118,7 +118,54 @@ body{
     margin-left: 0.15rem; 
 }
 
-.lenguage_icon{
+.language_icon{
     font-size: 0.7rem;
+
+}
+
+.main_translation{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 3rem;
+
+}
+.translation_line{
+    flex-grow: 1;
+    height: 1px;
+    background-color: #CCCCCC;
+    border: none;
+}
+.translation_title{
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #333333;
+}
+
+.definition_title{
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #2563EB;
+
+}
+
+.main_definitions{
+    margin-top: 2rem;
+}
+
+.list_definitions{
+    padding-left: 1.5rem;
+
+}
+
+.list_definitions li{
+    font-size: 1.1rem;
+    color: #333333;
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+.list_definitions li::marker{
+    color: #2563EB;
 
 }
